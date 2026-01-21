@@ -1,0 +1,228 @@
+
+
+/* Navigation Styles */
+nav {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+nav a:hover,
+nav button:hover {
+    transition: color 0.3s ease;
+}
+
+/* Hero Section Animations */
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Apply animations */
+h1 {
+    animation: slideInUp 0.8s ease-out;
+}
+
+h2 {
+    animation: slideInUp 0.8s ease-out 0.2s both;
+}
+
+p {
+    animation: slideInUp 0.8s ease-out 0.4s both;
+}
+
+button {
+    animation: slideInUp 0.8s ease-out 0.6s both;
+}
+
+.w-80 {
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Brain icon floating bubbles animation */
+.absolute {
+    animation: float 3s ease-in-out infinite;
+}
+
+.absolute:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.absolute:nth-child(2) {
+    animation-delay: 0.3s;
+}
+
+.absolute:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+.absolute:nth-child(4) {
+    animation-delay: 0.9s;
+}
+
+/* Search Input Styling */
+input[type="text"]::placeholder {
+    color: rgba(156, 163, 175, 0.7);
+}
+
+input[type="text"]:focus {
+    background-color: rgba(31, 41, 55, 0.8);
+    border-color: rgb(59, 130, 246);
+}
+
+/* Button Transitions */
+button {
+    transition: all 0.3s ease;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Gradient Background */
+@keyframes gradientShift {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+section {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+    background-size: 200% 200%;
+    animation: gradientShift 8s ease infinite;
+}
+
+/* Glass Morphism Effect for Bubbles */
+.backdrop-blur {
+    backdrop-filter: blur(10px);
+    background-color: rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.backdrop-blur:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: scale(1.05);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.25rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    p {
+        font-size: 1rem;
+    }
+
+    .w-80 {
+        width: 15rem;
+        height: 15rem;
+    }
+
+    .w-64 {
+        width: 12rem;
+        height: 12rem;
+    }
+
+    nav .hidden {
+        display: none;
+    }
+}
+
+/* ======================================================
+   DASHBOARD STYLES (DITAMBAHKAN – TIDAK MENGUBAH KODE DI ATAS)
+   ====================================================== */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: #ffffff;
+    border-radius: 22px;
+    padding: 24px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.stat-card.dark {
+    background: #1f1f1f;
+    color: #ffffff;
+}
+
+.stat-title {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.stat-value {
+    font-size: 36px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.stat-sub {
+    font-size: 13px;
+    opacity: 0.7;
+}
+
+.bar-chart {
+    display: flex;
+    gap: 14px;
+    align-items: flex-end;
+    margin-top: 25px;
+    height: 110px;
+}
+
+.bar {
+    width: 46px;
+    border-radius: 14px;
+    background: #c7f5b2;
+}
+
+.bar.secondary {
+    background: #b6a7ff;
+}
+
+.card-soft-green {
+    background: #c7f5b2;
+}
+
+.card-soft-purple {
+    background: #b6a7ff;
+}
+
+.circle-progress {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 14px solid rgba(0,0,0,0.1);
+    border-top-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 20px;
+}
